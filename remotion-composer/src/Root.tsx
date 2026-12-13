@@ -1,3 +1,4 @@
+import { MarketRibbonExplainer } from "./MarketRibbonExplainer";
 import { Composition, CalculateMetadataFunction } from "remotion";
 import { Explainer, ExplainerProps } from "./Explainer";
 import {
@@ -347,6 +348,15 @@ export const Root: React.FC = () => {
           fadeOutSeconds: 1.5,
           overlay: true,
         } as EndTagProps}
+      />
+      <Composition
+        id="MarketRibbonExplainer"
+        component={MarketRibbonExplainer}
+        durationInFrames={1350}
+        fps={30}
+        width={1920}
+        height={1080}
+        defaultProps={{}}
       />
     </>
   );
